@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-labelledby="title">
+  <title>Ingen Udgang</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#170f27"/><stop offset=".63" stop-color="#762d47"/><stop offset="1" stop-color="#d8bdd1"/></linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".58" stop-color="#101524" stop-opacity="0"/><stop offset="1" stop-color="#101524" stop-opacity=".88"/></linearGradient>
+    <style>.title{font:800 38px 'Arial',sans-serif;letter-spacing:2px;fill:#fff4d8;paint-order:stroke;stroke:#17202c;stroke-width:3px;stroke-linejoin:round}.caption{font:14px 'Arial',sans-serif;letter-spacing:4px;fill:#f3dfb7}</style>
+  </defs>
+  <rect width="600" height="900" fill="url(#background)"/>
+  <circle cx="300" cy="300" r="205" fill="#d8bdd1" opacity=".12"/>
+  <path d="M0 120h600M0 690h600" stroke="#fff3db" stroke-opacity=".14" stroke-width="2"/>
+  <g style="--light:#d8bdd1;--accent:#762d47"><rect x="80" y="220" width="440" height="440" fill="#28213d"/><path d="M145 650V350h310v300" fill="#17192d"/><path d="M145 350 300 230l155 120" fill="none" stroke="#100f20" stroke-width="28"/><circle cx="370" cy="445" r="70" fill="var(--accent)" opacity=".65"/><path d="M0 700q150-90 300 0t300 0" fill="none" stroke="var(--light)" stroke-width="12"/></g>
+  <rect y="650" width="600" height="250" fill="url(#shade)"/>
+  <path d="M32 32h536v836H32Z" fill="none" stroke="#fff2d5" stroke-opacity=".62" stroke-width="3"/>
+  <text x="300" y="760" text-anchor="middle" class="title">INGEN UDGANG</text>
+  <text x="300" y="850" text-anchor="middle" class="caption">WALLYWOOD • ORIGINAL STORY</text>
+</svg>

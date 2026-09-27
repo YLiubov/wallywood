@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-labelledby="title">
+  <title>Ildstorm</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#281b36"/><stop offset=".63" stop-color="#e85d45"/><stop offset="1" stop-color="#ffd27e"/></linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".58" stop-color="#101524" stop-opacity="0"/><stop offset="1" stop-color="#101524" stop-opacity=".88"/></linearGradient>
+    <style>.title{font:800 38px 'Arial',sans-serif;letter-spacing:2px;fill:#fff4d8;paint-order:stroke;stroke:#17202c;stroke-width:3px;stroke-linejoin:round}.caption{font:14px 'Arial',sans-serif;letter-spacing:4px;fill:#f3dfb7}</style>
+  </defs>
+  <rect width="600" height="900" fill="url(#background)"/>
+  <circle cx="300" cy="300" r="205" fill="#ffd27e" opacity=".12"/>
+  <path d="M0 120h600M0 690h600" stroke="#fff3db" stroke-opacity=".14" stroke-width="2"/>
+  <g style="--light:#ffd27e;--accent:#e85d45"><path d="M0 550 65 490v-95h68v45l75-105 95 102 96-176 97 142 104-90v237Z" fill="#251c35"/><circle cx="420" cy="360" r="86" fill="var(--light)"/><path d="M150 590h300l-70 150H220Z" fill="#171a30"/><path d="m288 740 12-145h12l10 145" fill="var(--light)"/><path d="M70 480q30-70 62 0m295-53q33-76 66 0" fill="none" stroke="var(--accent)" stroke-width="18"/></g>
+  <rect y="650" width="600" height="250" fill="url(#shade)"/>
+  <path d="M32 32h536v836H32Z" fill="none" stroke="#fff2d5" stroke-opacity=".62" stroke-width="3"/>
+  <text x="300" y="760" text-anchor="middle" class="title">ILDSTORM</text>
+  <text x="300" y="850" text-anchor="middle" class="caption">WALLYWOOD • ORIGINAL STORY</text>
+</svg>

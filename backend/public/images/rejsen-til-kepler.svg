@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-labelledby="title">
+  <title>Rejsen til Kepler</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#09152f"/><stop offset=".63" stop-color="#4659ad"/><stop offset="1" stop-color="#b4a5e9"/></linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".58" stop-color="#101524" stop-opacity="0"/><stop offset="1" stop-color="#101524" stop-opacity=".88"/></linearGradient>
+    <style>.title{font:800 38px 'Arial',sans-serif;letter-spacing:2px;fill:#fff4d8;paint-order:stroke;stroke:#17202c;stroke-width:3px;stroke-linejoin:round}.caption{font:14px 'Arial',sans-serif;letter-spacing:4px;fill:#f3dfb7}</style>
+  </defs>
+  <rect width="600" height="900" fill="url(#background)"/>
+  <circle cx="300" cy="300" r="205" fill="#b4a5e9" opacity=".12"/>
+  <path d="M0 120h600M0 690h600" stroke="#fff3db" stroke-opacity=".14" stroke-width="2"/>
+  <g style="--light:#b4a5e9;--accent:#4659ad"><circle cx="300" cy="430" r="155" fill="#b5a3dd" opacity=".65"/><circle cx="300" cy="430" r="120" fill="#19244a"/><path d="M190 450q110-85 220 0m-205 35q95-54 190 0" fill="none" stroke="var(--accent)" stroke-width="12"/><path d="M80 665h440M120 665V560h360v105" fill="none" stroke="#d7dfd5" stroke-width="12"/><g fill="var(--light)"><circle cx="90" cy="180" r="5"/><circle cx="510" cy="220" r="5"/><circle cx="210" cy="120" r="4"/></g></g>
+  <rect y="650" width="600" height="250" fill="url(#shade)"/>
+  <path d="M32 32h536v836H32Z" fill="none" stroke="#fff2d5" stroke-opacity=".62" stroke-width="3"/>
+  <text x="300" y="760" text-anchor="middle" class="title">REJSEN TIL KEPLER</text>
+  <text x="300" y="850" text-anchor="middle" class="caption">WALLYWOOD • ORIGINAL STORY</text>
+</svg>

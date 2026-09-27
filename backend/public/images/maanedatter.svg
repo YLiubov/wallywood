@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-labelledby="title">
+  <title>Månedatter</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#18244a"/><stop offset=".63" stop-color="#7460a9"/><stop offset="1" stop-color="#f2d789"/></linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".58" stop-color="#101524" stop-opacity="0"/><stop offset="1" stop-color="#101524" stop-opacity=".88"/></linearGradient>
+    <style>.title{font:800 38px 'Arial',sans-serif;letter-spacing:2px;fill:#fff4d8;paint-order:stroke;stroke:#17202c;stroke-width:3px;stroke-linejoin:round}.caption{font:14px 'Arial',sans-serif;letter-spacing:4px;fill:#f3dfb7}</style>
+  </defs>
+  <rect width="600" height="900" fill="url(#background)"/>
+  <circle cx="300" cy="300" r="205" fill="#f2d789" opacity=".12"/>
+  <path d="M0 120h600M0 690h600" stroke="#fff3db" stroke-opacity=".14" stroke-width="2"/>
+  <g style="--light:#f2d789;--accent:#7460a9"><path d="M300 205c-145 0-205 128-205 255 0 120 94 184 205 184s205-64 205-184c0-127-60-255-205-255Z" fill="#263d42"/><path d="M300 325c-28-55-105-28-83 28 16 42 83 86 83 86s67-44 83-86c22-56-55-83-83-28Z" fill="var(--light)"/><path d="M65 670 150 465m385 205-85-205M180 700l56-225m184 225-56-225" stroke="#101f2d" stroke-width="24"/></g>
+  <rect y="650" width="600" height="250" fill="url(#shade)"/>
+  <path d="M32 32h536v836H32Z" fill="none" stroke="#fff2d5" stroke-opacity=".62" stroke-width="3"/>
+  <text x="300" y="760" text-anchor="middle" class="title">MÅNEDATTER</text>
+  <text x="300" y="850" text-anchor="middle" class="caption">WALLYWOOD • ORIGINAL STORY</text>
+</svg>

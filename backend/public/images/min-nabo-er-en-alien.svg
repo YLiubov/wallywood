@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-labelledby="title">
+  <title>Min Nabo er en Alien</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#352448"/><stop offset=".63" stop-color="#df8b70"/><stop offset="1" stop-color="#ffe29b"/></linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".58" stop-color="#101524" stop-opacity="0"/><stop offset="1" stop-color="#101524" stop-opacity=".88"/></linearGradient>
+    <style>.title{font:800 38px 'Arial',sans-serif;letter-spacing:2px;fill:#fff4d8;paint-order:stroke;stroke:#17202c;stroke-width:3px;stroke-linejoin:round}.caption{font:14px 'Arial',sans-serif;letter-spacing:4px;fill:#f3dfb7}</style>
+  </defs>
+  <rect width="600" height="900" fill="url(#background)"/>
+  <circle cx="300" cy="300" r="205" fill="#ffe29b" opacity=".12"/>
+  <path d="M0 120h600M0 690h600" stroke="#fff3db" stroke-opacity=".14" stroke-width="2"/>
+  <g style="--light:#ffe29b;--accent:#df8b70"><path d="M75 490 300 300l225 190v190H75Z" fill="#51384c"/><path d="M250 690q8-145 50-145t50 145" fill="#65b9a0"/><circle cx="300" cy="470" r="55" fill="#75c9a9"/><circle cx="282" cy="458" r="7" fill="#122b39"/><circle cx="318" cy="458" r="7" fill="#122b39"/><path d="M282 488q18 17 36 0" fill="none" stroke="#122b39" stroke-width="6"/><path d="M420 620h80" stroke="var(--light)" stroke-width="14"/></g>
+  <rect y="650" width="600" height="250" fill="url(#shade)"/>
+  <path d="M32 32h536v836H32Z" fill="none" stroke="#fff2d5" stroke-opacity=".62" stroke-width="3"/>
+  <text x="300" y="760" text-anchor="middle" class="title">MIN NABO ER EN</text><text x="300" y="807" text-anchor="middle" class="title">ALIEN</text>
+  <text x="300" y="850" text-anchor="middle" class="caption">WALLYWOOD • ORIGINAL STORY</text>
+</svg>

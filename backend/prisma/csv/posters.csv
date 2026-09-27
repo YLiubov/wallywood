@@ -1,0 +1,41 @@
+id,name,slug,description,image,width,height,price,stock,createdAt,updatedAt
+1,Sunset Boulevard,sunset-boulevard,"En varm, filmisk solnedgang over en stille boulevard.",/images/sunset.jpg,50,70,29.95,12,2026-01-03T10:00:00.000Z,2026-01-03T10:00:00.000Z
+2,Deep Space,deep-space,"En minimalistisk rejse gennem rummets dybe stilhed.",/images/space.jpg,70,100,39.5,8,2026-01-04T10:00:00.000Z,2026-01-04T10:00:00.000Z
+3,Forest Morning,forest-morning,"Et roligt portræt af tågede træer i det første morgenlys.",/images/forest.jpg,40,60,24,20,2026-01-05T10:00:00.000Z,2026-01-05T10:00:00.000Z
+4,Ildstorm,ildstorm,"En by i flammer og en enkelt mand, der nægter at flygte.",/images/ildstorm.svg,50,75,199.00,12,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+5,Sidste Udvej,sidste-udvej,"Et sidste tog mod sikkerhed – eller undergang.",/images/sidste-udvej.svg,50,75,199.00,10,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+6,Mørkets Hævn,moerkets-haevn,"Da natten falder, vågner hævnen.",/images/moerkets-haevn.svg,50,75,219.00,8,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+7,Grænseløs,graenseloes,"Jagten på frihed krydser alle grænser.",/images/graenseloes.svg,50,75,199.00,15,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+8,Den Glemte Kyst,den-glemte-kyst,"En skjult kyst, et glemt kort og en farlig rejse.",/images/den-glemte-kyst.svg,50,75,229.00,9,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+9,Jagten på Nordstjernen,jagten-paa-nordstjernen,"Mod nord, mod eventyret, mod det ukendte.",/images/jagten-paa-nordstjernen.svg,50,75,229.00,7,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+10,Ørkenens Port,oerkenens-port,"En portal i sandet åbner for en ny verden.",/images/oerkenens-port.svg,50,75,249.00,6,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+11,Under Isen,under-isen,"Under den frosne overflade venter en hemmelighed.",/images/under-isen.svg,50,75,229.00,11,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+12,Havets Stille Stemme,havets-stille-stemme,"En dokumentar om livet under bølgerne.",/images/havets-stille-stemme.svg,50,75,179.00,20,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+13,Byens Åndedræt,byens-aandedraet,"Menneskene, lydene og rytmen i en storby.",/images/byens-aandedraet.svg,50,75,179.00,18,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+14,Mellem Linjerne,mellem-linjerne,"Historierne, vi ikke ser, men føler.",/images/mellem-linjerne.svg,50,75,189.00,14,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+15,Efterårslys,efteraarslys,"En families sidste efterår i det gamle hus.",/images/efteraarslys.svg,50,75,209.00,10,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+16,Tavse Rum,tavse-rum,"Ordene, der aldrig blev sagt, fylder stadig.",/images/tavse-rum.svg,50,75,209.00,12,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+17,Broen Vi Byggede,broen-vi-byggede,"To mennesker, én bro og en fælles fortid.",/images/broen-vi-byggede.svg,50,75,219.00,9,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+18,Dragen i Tågen,dragen-i-taagen,"En ung helt, en tåget dal og en glemt drage.",/images/dragen-i-taagen.svg,50,75,249.00,7,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+19,Månedatter,maanedatter,"Hun er født af månen, men jaget af solen.",/images/maanedatter.svg,50,75,249.00,6,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+20,Skovens Hjerte,skovens-hjerte,"En fortryllet skov beskytter sin sidste hemmelighed.",/images/skovens-hjerte.svg,50,75,239.00,10,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+21,Den Syvende Port,den-syvende-port,"Syv porte. Én skæbne. Ingen vej tilbage.",/images/den-syvende-port.svg,50,75,259.00,5,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+22,Nattens Hus,nattens-hus,"Et hus, der vågner, når mørket falder på.",/images/nattens-hus.svg,50,75,219.00,9,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+23,Kælderen,kaelderen,"Nogle døre bør forblive lukkede.",/images/kaelderen.svg,50,75,199.00,12,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+24,Spejlbilledet,spejlbilledet,"Det, du ser, er ikke altid dig.",/images/spejlbilledet.svg,50,75,209.00,11,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+25,Ingen Udgang,ingen-udgang,"En labyrint af frygt uden vej ud.",/images/ingen-udgang.svg,50,75,219.00,7,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+26,Kaffe og Kaos,kaffe-og-kaos,"En café, en katastrofe og alt for meget kaffe.",/images/kaffe-og-kaos.svg,50,75,179.00,22,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+27,Min Nabo er en Alien,min-nabo-er-en-alien,"Han låner sukker – og planlægger måske en invasion.",/images/min-nabo-er-en-alien.svg,50,75,189.00,18,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+28,Ferien der Varede Ved,ferien-der-varede-ved,"En ferie, der aldrig burde være startet.",/images/ferien-der-varede-ved.svg,50,75,179.00,20,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+29,Bryllup på Afveje,bryllup-paa-afveje,"Kærlighed, kaos og en meget forvirret præst.",/images/bryllup-paa-afveje.svg,50,75,189.00,16,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+30,Den Kolde Sag,den-kolde-sag,"En gammel sag, et nyt spor og en farlig sandhed.",/images/den-kolde-sag.svg,50,75,219.00,10,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+31,Skyggen i Vinduet,skyggen-i-vinduet,"Nogen ser dig. Nogen venter.",/images/skyggen-i-vinduet.svg,50,75,209.00,13,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+32,Femte Vidne,femte-vidne,"Fire vidner. Én løgn. Én overlever.",/images/femte-vidne.svg,50,75,229.00,8,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+33,Mord i Mørket,mord-i-moerket,"Et mord, en mørk by og ingen spor.",/images/mord-i-moerket.svg,50,75,219.00,9,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+34,Sommer i København,sommer-i-koebenhavn,"To fremmede, én sommer og en by fuld af muligheder.",/images/sommer-i-koebenhavn.svg,50,75,199.00,17,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+35,Toget mod Nord,toget-mod-nord,"En togrejse, der ændrer to liv for altid.",/images/toget-mod-nord.svg,50,75,209.00,14,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+36,Breve til Dig,breve-til-dig,"Ord på papir, der binder to hjerter sammen.",/images/breve-til-dig.svg,50,75,189.00,19,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+37,Dans Under Stjernerne,dans-under-stjernerne,"En dans, en nat og en kærlighed, der varer ved.",/images/dans-under-stjernerne.svg,50,75,199.00,15,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+38,Rejsen til Kepler,rejsen-til-kepler,"Menneskehedens sidste håb ligger 600 lysår væk.",/images/rejsen-til-kepler.svg,50,75,269.00,6,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+39,Kolonien,kolonien,"En ny verden, en gammel frygt.",/images/kolonien.svg,50,75,249.00,8,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
+40,Tidens Kant,tidens-kant,"Tiden er ikke en linje – den er en fælde.",/images/tidens-kant.svg,50,75,259.00,5,2026-02-01T10:00:00.000Z,2026-02-01T10:00:00.000Z
